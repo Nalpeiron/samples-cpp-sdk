@@ -8,9 +8,12 @@ Install the required build tools and native dependencies:
 brew install cmake curl openssl@3
 ```
 
-If OpenSSL is not discovered automatically, export the Homebrew paths before configuring:
+The sample requires libcurl 8.23.0 or newer to address CVE-2026-92392. Upgrade an existing Homebrew curl installation with `brew upgrade curl`.
+
+Select Homebrew curl and OpenSSL before configuring:
 
 ```bash
+export CMAKE_PREFIX_PATH="$(brew --prefix curl):$(brew --prefix openssl@3)${CMAKE_PREFIX_PATH:+:$CMAKE_PREFIX_PATH}"
 export LDFLAGS="-L$(brew --prefix openssl@3)/lib ${LDFLAGS:-}"
 export CPPFLAGS="-I$(brew --prefix openssl@3)/include ${CPPFLAGS:-}"
 ```

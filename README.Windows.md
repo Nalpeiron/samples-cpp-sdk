@@ -21,7 +21,7 @@ cd vcpkg
 bootstrap-vcpkg.bat
 ```
 
-The sample uses `vcpkg` manifest mode, so dependencies are resolved automatically during CMake configure when the toolchain file is provided.
+The sample uses `vcpkg` manifest mode, so dependencies are resolved automatically during CMake configure when the toolchain file is provided. The pinned baseline provides curl 8.23.0 and OpenSSL 3.6.5. On Windows, curl uses Schannel for TLS.
 
 ## 2. Configure and Build
 

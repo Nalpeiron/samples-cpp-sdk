@@ -9,6 +9,8 @@ sudo apt update
 sudo apt install build-essential cmake libcurl4-openssl-dev libssl-dev zlib1g-dev
 ```
 
+The sample requires libcurl 8.23.0 or newer to address CVE-2026-92392. Check the version of the development package provided by your distribution. If it is older, install a newer libcurl under a separate prefix and pass `-DCURL_ROOT=/path/to/curl` to CMake. CMake rejects versions below 8.23.0, including older distribution packages with backported fixes.
+
 The sample builds the SDK wrapper from `SDK/src` as part of the sample build, so it also needs the SDK's native dependencies such as the zlib development package.
 
 If you are using another Linux distribution, follow the dependency guidance from the SDK package under `SDK/src/README.Linux.md` and install the equivalent zlib development package for your distribution.
