@@ -8,7 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include(${CMAKE_SOURCE_DIR}/cmake/PlatformConfig.cmake)
 message("Detected platform: ${SYSTEM}")
 
-find_package(CURL REQUIRED)
+find_package(CURL 8.23.0 REQUIRED)
 find_package(OpenSSL REQUIRED)
 
 set(ZENTITLE_CPP_SDK_DIR "" CACHE PATH "Path to the unpacked Zentitle SDK source directory (.../SDK/src)")

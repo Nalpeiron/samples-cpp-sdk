@@ -4,12 +4,14 @@
   "dependencies": [
     {
       "name": "curl",
+      "version>=": "8.23.0",
       "default-features": false,
-      "features": ["schannel"],
+      "features": ["ssl"],
       "platform": "windows"
     },
     {
       "name": "curl",
+      "version>=": "8.23.0",
       "platform": "!windows"
     },
     {
@@ -17,5 +19,5 @@
       "version>=": "3.5.1"
     }
   ],
-  "builtin-baseline": "ea2a964f9303270322cf3f2d51c265ba146c422d"
+  "builtin-baseline": "357b1a6f8343064ca982a20771e420fcecfe7efc"
 }
